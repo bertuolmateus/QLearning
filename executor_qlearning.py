@@ -8,9 +8,6 @@ COMO FUNCIONA A COORDENAÇÃO:
     3. Entrega as mensagens aos vizinhos corretos (simulação assíncrona)
     4. Registra métricas globais (conflitos, epsilon médio, recompensas)
 
-  Fase de resolução final: após o aprendizado, agentes com menor prioridade
-  cedem deterministicamente até não haver conflitos.
-
 SAÍDA:
   - convergencia_conflitos.png
   - decaimento_epsilon.png
