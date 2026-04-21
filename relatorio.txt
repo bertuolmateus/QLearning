@@ -1,0 +1,43 @@
+PS C:\Users\Mateus\Desktop\ia> python executor_qlearning.py
+Iniciando simulação — 800 iterações, 5 agentes
+
+  Iter    1/800  conflitos=2  ε=0.990  recompensa=+42.0
+  Iter  100/800  conflitos=2  ε=0.366  recompensa=-62.0
+  Iter  200/800  conflitos=4  ε=0.134  recompensa=-93.0
+  Iter  300/800  conflitos=4  ε=0.049  recompensa=-96.0
+
+  Iter  400/800  conflitos=3  ε=0.018  recompensa=-32.0
+  Iter  500/800  conflitos=4  ε=0.010  recompensa=+50.0
+  Iter  600/800  conflitos=3  ε=0.010  recompensa=-2.0
+  Iter  700/800  conflitos=2  ε=0.010  recompensa=+50.0
+  Iter  800/800  conflitos=2  ε=0.010  recompensa=-40.0
+
+  [Fase de resolução por prioridade...]
+  Conflitos após resolução: 0
+
+=======================================================
+  VALIDAÇÃO DA ALOCAÇÃO FINAL
+=======================================================
+  Palestrante_A0        slot=10:00  prioridade=1
+  Palestrante_A1        slot=14:00  prioridade=3
+  Palestrante_A2        slot=09:00  prioridade=2
+  Palestrante_A3        slot=11:00  prioridade=0
+  Palestrante_A4        slot=15:00  prioridade=4
+-------------------------------------------------------
+  RESULTADO: alocação válida — sem conflitos!
+=======================================================
+
+
+Gerando gráficos...
+  Salvo: convergencia_conflitos.png
+  Salvo: decaimento_epsilon.png
+  Salvo: alocacao_final.png
+  Salvo: recompensa_acumulada.png
+Gráficos gerados com sucesso.
+
+Resumo:
+  Total de conflitos na fase Q-Learning : 1989
+  Conflitos na iteração final           : 2
+  Conflitos após resolução final        : 0
+  Alocação sem conflito                 : sim
+  Epsilon final (médio)                 : 0.0100
